@@ -140,7 +140,7 @@ export default function DonorCard({ donor, index }) {
                         background: 'var(--color-bg-card)', padding: '30px', borderRadius: '15px', width: '100%', maxWidth: '400px',
                         border: '1px solid var(--color-border)', boxShadow: '0 10px 40px rgba(0,0,0,0.5)', display: 'flex', flexDirection: 'column', gap: '15px'
                     }} onClick={e => e.stopPropagation()}>
-                        <h3 style={{ fontSize: '1.4rem', fontFamily: 'var(--font-heading)', color: 'white', marginBottom: '5px' }}>Request Blood</h3>
+                        <h3 style={{ fontSize: '1.4rem', fontFamily: 'var(--font-heading)', color: 'var(--color-text-primary)', marginBottom: '5px' }}>Request Blood</h3>
                         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', lineHeight: '1.5' }}>
                             Please provide your details. This information will be securely shared with the donor and the selected hospital.
                         </p>
@@ -151,7 +151,7 @@ export default function DonorCard({ donor, index }) {
                                 type="text"
                                 value={reqData.name}
                                 onChange={e => setReqData({ ...reqData, name: e.target.value })}
-                                style={{ padding: '12px', borderRadius: '8px', background: 'var(--color-surface)', border: `1px solid ${reqErrors.name ? 'var(--color-red-primary)' : 'var(--color-border)'}`, color: 'white' }}
+                                style={{ padding: '12px', borderRadius: '8px', background: 'var(--color-surface)', border: `1px solid ${reqErrors.name ? 'var(--color-red-primary)' : 'var(--color-border)'}`, color: 'var(--color-text-primary)' }}
                                 placeholder="Patient or Requester Name"
                             />
                         </div>
@@ -162,7 +162,7 @@ export default function DonorCard({ donor, index }) {
                                 type="tel"
                                 value={reqData.phone}
                                 onChange={e => setReqData({ ...reqData, phone: e.target.value })}
-                                style={{ padding: '12px', borderRadius: '8px', background: 'var(--color-surface)', border: `1px solid ${reqErrors.phone ? 'var(--color-red-primary)' : 'var(--color-border)'}`, color: 'white' }}
+                                style={{ padding: '12px', borderRadius: '8px', background: 'var(--color-surface)', border: `1px solid ${reqErrors.phone ? 'var(--color-red-primary)' : 'var(--color-border)'}`, color: 'var(--color-text-primary)' }}
                                 placeholder="Emergency Contact Number"
                             />
                         </div>
@@ -173,7 +173,7 @@ export default function DonorCard({ donor, index }) {
                                 type="email"
                                 value={reqData.email}
                                 onChange={e => setReqData({ ...reqData, email: e.target.value })}
-                                style={{ padding: '12px', borderRadius: '8px', background: 'var(--color-surface)', border: `1px solid ${reqErrors.email ? 'var(--color-red-primary)' : 'var(--color-border)'}`, color: 'white' }}
+                                style={{ padding: '12px', borderRadius: '8px', background: 'var(--color-surface)', border: `1px solid ${reqErrors.email ? 'var(--color-red-primary)' : 'var(--color-border)'}`, color: 'var(--color-text-primary)' }}
                                 placeholder="Your Email"
                             />
                         </div>
@@ -209,7 +209,7 @@ export default function DonorCard({ donor, index }) {
                                 </svg>
                             </div>
                         </div>
-                        <h3 style={{ fontSize: '1.4rem', fontFamily: 'var(--font-heading)', color: 'white', marginBottom: '10px' }}>Request Dispatched</h3>
+                        <h3 style={{ fontSize: '1.4rem', fontFamily: 'var(--font-heading)', color: 'var(--color-text-primary)', marginBottom: '10px' }}>Request Dispatched</h3>
                         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem', lineHeight: '1.6', marginBottom: '25px' }}>
                             Your details (<strong>{reqData.name}</strong>) have been securely shared with the hospital and an urgent notification was sent to <strong>{donor.name}</strong>.
                         </p>

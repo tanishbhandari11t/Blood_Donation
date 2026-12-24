@@ -136,7 +136,7 @@ export default function App() {
           {loading ? (
             <LoadingSpinner />
           ) : error ? (
-            <div className="error-state" id="error-state">
+            <div className="error-state" id="error-state" style={{ color: 'var(--color-text-primary)' }}>
               <div className="error-state__icon">⚠️</div>
               <h3 className="error-state__title">Connection Error</h3>
               <p className="error-state__message">{error}</p>

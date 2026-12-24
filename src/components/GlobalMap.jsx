@@ -54,8 +54,8 @@ export default function GlobalMap() {
                         height={400}
                         style={{ width: "100%", height: "auto" }}
                     >
-                        <Sphere stroke="#2d2d42" strokeWidth={0.5} />
-                        <Graticule stroke="#2d2d42" strokeWidth={0.5} />
+                        <Sphere stroke="#e0e0e0" strokeWidth={0.5} />
+                        <Graticule stroke="#e0e0e0" strokeWidth={0.5} />
                         <Geographies geography={geoUrl}>
                             {({ geographies }) =>
                                 geographies.map((geo) => {
@@ -65,20 +65,20 @@ export default function GlobalMap() {
                                     );
 
                                     // Default fill for countries without data
-                                    const fill = d ? colorScale(d.rate) : "#2d2d42";
+                                    const fill = d ? colorScale(d.rate) : "#e0e0e0";
 
                                     return (
                                         <Geography
                                             key={geo.rsmKey}
                                             geography={geo}
                                             fill={fill}
-                                            stroke="#1a1a2e"
+                                            stroke="#f0f0f0"
                                             strokeWidth={0.5}
                                             style={{
                                                 default: { outline: "none", transition: "all 0.3s ease" },
                                                 hover: {
                                                     outline: "none",
-                                                    fill: d ? "#ffcccc" : "#3d3d5c",
+                                                    fill: d ? "#ffcccc" : "#cccccc",
                                                     cursor: "pointer",
                                                     transform: "scale(1.01)",
                                                     transformOrigin: "center",
@@ -129,7 +129,7 @@ export default function GlobalMap() {
                             <span>Low (&lt;7)</span>
                         </div>
                         <div className="legend-item">
-                            <span className="legend-color" style={{ background: "#2d2d42" }}></span>
+                            <span className="legend-color" style={{ background: "#e0e0e0" }}></span>
                             <span>No Data</span>
                         </div>
                     </div>
